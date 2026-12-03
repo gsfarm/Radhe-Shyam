@@ -12,7 +12,7 @@ header{background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid v
 .nav{max-width:1120px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}
 .brand{font-weight:900;color:var(--green);font-size:20px;letter-spacing:.3px}.brand small{display:block;font-size:10px;color:var(--orange);letter-spacing:2px;margin-top:3px}
 nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:14px;font-weight:700}
-.hero{background:linear-gradient(110deg,rgba(9,55,35,.94),rgba(23,107,69,.78)),url('images/paratha-meal.jpg');background-size:cover;background-position:center;color:white}
+.hero{background:linear-gradient(110deg,rgba(9,55,35,.94),rgba(23,107,69,.78)),url('paratha-meal.jpg');background-size:cover;background-position:center;color:white}
 .hero-inner{max-width:1120px;margin:auto;padding:76px 20px 80px}.tag{display:inline-block;background:#ffffff20;border:1px solid #ffffff55;border-radius:30px;padding:8px 13px;font-size:12px;letter-spacing:1px}
 h1{font-size:clamp(38px,6vw,64px);line-height:1.04;margin:20px 0 14px;max-width:700px}.hero p{font-size:18px;line-height:1.6;max-width:560px;color:#edf5ef}
 .btn{display:inline-block;background:var(--orange);color:#fff;border:0;border-radius:8px;padding:13px 18px;font-weight:800;text-decoration:none;cursor:pointer}.btn.secondary{background:white;color:var(--green);margin-left:8px}
@@ -53,20 +53,18 @@ footer{background:var(--deep);color:#e9f2eb;padding:30px 20px;text-align:center}
 const WHATSAPP_NUMBER = "919878657346"; // RADHE SHYAM WhatsApp number
 const UPI_ID = ""; // optional, e.g. yourname@upi (configure and verify before use)
 const menu = [
- {id:1,name:"Aloo Paratha",category:"Breakfast",price:60,desc:"Punjabi-style potato-stuffed paratha, served hot.",img:"images/aloo-paratha.jpg"},
- {id:2,name:"Gobi Paratha",category:"Breakfast",price:60,desc:"Fresh cauliflower-stuffed paratha.",img:"images/gobi-paratha.jpg"},
- {id:3,name:"Plain Paratha",category:"Breakfast",price:35,desc:"Flaky, freshly cooked Punjabi paratha.",img:"images/plain-paratha.jpg"},
- {id:4,name:"Paneer Paratha",category:"Breakfast",price:80,desc:"Paratha stuffed with seasoned paneer.",img:"images/paratha-meal.jpg"},
- {id:5,name:"Chole Bhature",category:"Breakfast",price:120,desc:"Classic North Indian breakfast favourite.",img:"images/chole-bhature.jpg"},
- {id:6,name:"Dal Chawal",category:"Ghar Ka Khana",price:90,desc:"Simple ghar jaisa dal aur steamed rice.",img:"images/dal-chawal.jpg"},
- {id:7,name:"Roti Sabzi Meal",category:"Ghar Ka Khana",price:100,desc:"Fresh rotis with seasonal vegetarian sabzi.",img:"images/roti-sabzi.jpg"},
- {id:8,name:"Rajma Chawal",category:"Ghar Ka Khana",price:120,desc:"Homestyle rajma served with rice.",img:"images/rajma-chawal.jpg"},
- {id:9,name:"Kadhi Chawal",category:"Ghar Ka Khana",price:110,desc:"Punjabi kadhi with rice.",img:"images/dal-chawal.jpg"},
- {id:10,name:"Simple Veg Thali",category:"Ghar Ka Khana",price:150,desc:"Roti, dal, seasonal sabzi, rice and salad.",img:"images/paratha-meal.jpg"},
- {id:11,name:"Paneer Butter Masala",category:"Main Course",price:220,desc:"Creamy tomato gravy with soft paneer.",img:"images/paneer-curry.jpg"},
- {id:12,name:"Masala Dosa",category:"South Indian",price:100,desc:"Crispy dosa with potato masala.",img:"images/plain-paratha.jpg"},
- {id:13,name:"Veg Fried Rice",category:"Chinese",price:140,desc:"Wok-tossed rice with fresh vegetables.",img:"images/roti-sabzi.jpg"},
- {id:14,name:"Gulab Jamun",category:"Desserts",price:60,desc:"Two soft, syrup-soaked pieces.",img:"images/paneer-curry.jpg"}
+ {id:1,name:"Aloo Paratha",category:"Breakfast",price:60,desc:"Punjabi-style potato-stuffed paratha, served hot.",img:"aloo-paratha.jpg"},
+ {id:2,name:"Gobi Paratha",category:"Breakfast",price:60,desc:"Fresh cauliflower-stuffed paratha.",img:"gobi-paratha.jpg"},
+ {id:3,name:"Plain Paratha",category:"Breakfast",price:35,desc:"Flaky, freshly cooked Punjabi paratha.",img:"plain-paratha.jpg"},
+ {id:4,name:"Paneer Paratha",category:"Breakfast",price:80,desc:"Paratha stuffed with seasoned paneer.",img:"paratha-meal.jpg"},
+ {id:5,name:"Chole Bhature",category:"Breakfast",price:120,desc:"Classic North Indian breakfast favourite.",img:"chole-bhature.jpg"},
+ {id:6,name:"Dal Chawal",category:"Ghar Ka Khana",price:90,desc:"Simple ghar jaisa dal aur steamed rice.",img:"dal-chawal.jpg"},
+ {id:7,name:"Roti Sabzi Meal",category:"Ghar Ka Khana",price:100,desc:"Fresh rotis with seasonal vegetarian sabzi.",img:"roti-sabzi.jpg"},
+ {id:8,name:"Rajma Chawal",category:"Ghar Ka Khana",price:120,desc:"Homestyle rajma served with rice.",img:"rajma-chawal.jpg"},
+ {id:9,name:"Kadhi Chawal",category:"Ghar Ka Khana",price:110,desc:"Punjabi kadhi with rice.",img:"dal-chawal.jpg"},
+ {id:10,name:"Simple Veg Thali",category:"Ghar Ka Khana",price:150,desc:"Roti, dal, seasonal sabzi, rice and salad.",img:"paratha-meal.jpg"},
+ {id:11,name:"Paneer Butter Masala",category:"Main Course",price:220,desc:"Creamy tomato gravy with soft paneer.",img:"paneer-curry.jpg"},
+ {id:13,name:"Veg Fried Rice",category:"Chinese",price:140,desc:"Wok-tossed rice with fresh vegetables.",img:"roti-sabzi.jpg"},
 ];
 let cart={}; let active="All";
 const rupees=n=>"₹"+n.toLocaleString("en-IN");
