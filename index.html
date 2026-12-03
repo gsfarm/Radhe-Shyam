@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#176b45">
+<title>RADHE SHYAM (ONLY VEG) | Pure Vegetarian Food</title>
+<style>
+:root{--green:#176b45;--deep:#104b32;--cream:#fffaf0;--orange:#e58b2a;--ink:#24332b;--muted:#68756d;--line:#e9eee9}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink)}
+header{background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+.nav{max-width:1120px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{font-weight:900;color:var(--green);font-size:20px;letter-spacing:.3px}.brand small{display:block;font-size:10px;color:var(--orange);letter-spacing:2px;margin-top:3px}
+nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:14px;font-weight:700}
+.hero{background:linear-gradient(110deg,rgba(9,55,35,.94),rgba(23,107,69,.78)),url('images/paratha-meal.jpg');background-size:cover;background-position:center;color:white}
+.hero-inner{max-width:1120px;margin:auto;padding:76px 20px 80px}.tag{display:inline-block;background:#ffffff20;border:1px solid #ffffff55;border-radius:30px;padding:8px 13px;font-size:12px;letter-spacing:1px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.04;margin:20px 0 14px;max-width:700px}.hero p{font-size:18px;line-height:1.6;max-width:560px;color:#edf5ef}
+.btn{display:inline-block;background:var(--orange);color:#fff;border:0;border-radius:8px;padding:13px 18px;font-weight:800;text-decoration:none;cursor:pointer}.btn.secondary{background:white;color:var(--green);margin-left:8px}
+.wrap{max-width:1120px;margin:auto;padding:54px 20px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.eyebrow{color:var(--orange);font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase}h2{font-size:32px;margin:8px 0}.sub{color:var(--muted);line-height:1.5}
+.categories{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0 26px}.chip{border:1px solid #dce6dd;background:#fff;border-radius:30px;padding:9px 15px;cursor:pointer;font-weight:700;color:var(--green)}.chip.active{background:var(--green);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.food{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 5px 20px #1b3a2410}.food img{width:100%;height:175px;object-fit:cover;background:#edf2ed}.food-body{padding:16px}.food h3{margin:0 0 7px}.food p{color:var(--muted);font-size:13px;min-height:34px;line-height:1.4}.food-foot{display:flex;justify-content:space-between;align-items:center;margin-top:13px}.price{font-weight:900;color:var(--green);font-size:18px}.add{border:0;background:var(--green);color:#fff;padding:10px 13px;border-radius:7px;font-weight:800;cursor:pointer}
+.cart{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}.cart-row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}.cart-row button{border:0;background:none;color:#b34b35;cursor:pointer}.total{display:flex;justify-content:space-between;font-size:20px;font-weight:900;padding:16px 0}
+.checkout{display:grid;grid-template-columns:1fr 1fr;gap:22px}.field{width:100%;padding:12px;border:1px solid #dce4dc;border-radius:8px;margin:6px 0 13px;font:inherit}.pay{display:flex;gap:15px;flex-wrap:wrap;font-size:14px;margin:8px 0 16px}
+.info{background:#eaf3ec;border-radius:16px;padding:25px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.info strong{display:block;color:var(--green);margin-bottom:6px}
+footer{background:var(--deep);color:#e9f2eb;padding:30px 20px;text-align:center}.notice{font-size:12px;color:var(--muted);line-height:1.5;margin-top:12px}
+@media(max-width:760px){nav{display:none}.grid{grid-template-columns:1fr 1fr}.checkout{grid-template-columns:1fr}.info{grid-template-columns:1fr}.hero-inner{padding:55px 20px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.section-head{display:block}.btn.secondary{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">RADHE SHYAM <small>PURE VEGETARIAN</small></div><nav><a href="#menu">Menu</a><a href="#order">Order Online</a><a href="#contact">Contact</a></nav><a class="btn" href="#menu">Order Now</a></div></header>
+<section class="hero"><div class="hero-inner"><span class="tag">100% PURE VEG • FRESHLY PREPARED</span><h1>Breakfast, Lunch<br>& Dinner.</h1><p>Welcome to RADHE SHYAM (ONLY VEG) — delicious vegetarian food made with care. Explore the menu and place your order online.</p><a class="btn" href="#menu">Explore Menu</a><a class="btn secondary" href="#order">View Cart</a></div></section>
+<main>
+<section class="wrap" id="menu"><div class="section-head"><div><div class="eyebrow">Our menu</div><h2>Fresh from our kitchen</h2><div class="sub">Breakfast, Lunch & Dinner • Fresh Punjabi parathas and ghar jaisa vegetarian khana. Sample prices shown; confirm final rates before publishing.</div></div></div>
+<div class="categories" id="filters"></div><div class="grid" id="products"></div></section>
+<section class="wrap" id="tiffin">
+<div class="eyebrow">Monthly meal plans</div>
+<h2>Monthly Tiffin Service</h2>
+<p class="sub">Ghar jaisa fresh, pure vegetarian khana delivered regularly. Monthly plans are for 26 service days (one person). Delivery charges, if any, depend on your area.</p>
+<div class="grid">
+ <article class="food"><div class="food-body"><div class="eyebrow">Plan 01</div><h3>Lunch Tiffin</h3><p>Daily home-style vegetarian lunch: roti, seasonal sabzi, dal and rice as per the daily menu. One person, 26 service days.</p><div class="food-foot"><span class="price">₹2,600 / month</span><button class="add" onclick="tiffinEnquiry('Monthly Lunch Tiffin at ₹2,600 for 26 days')">Enquire</button></div></div></article>
+ <article class="food"><div class="food-body"><div class="eyebrow">Plan 02</div><h3>Dinner Tiffin</h3><p>Fresh vegetarian dinner: roti, seasonal sabzi, dal and/or rice as per the daily menu. One person, 26 service days.</p><div class="food-foot"><span class="price">₹2,600 / month</span><button class="add" onclick="tiffinEnquiry('Monthly Dinner Tiffin at ₹2,600 for 26 days')">Enquire</button></div></div></article>
+ <article class="food"><div class="food-body"><div class="eyebrow">Plan 03</div><h3>Lunch + Dinner</h3><p>Lunch and dinner each service day for one person. Value plan for regular home-style meals, 26 service days.</p><div class="food-foot"><span class="price">₹4,800 / month</span><button class="add" onclick="tiffinEnquiry('Monthly Lunch + Dinner Tiffin at ₹4,800 for 26 days')">Enquire</button></div></div></article>
+</div>
+<p class="notice">Plans are for 26 service days per month and one person. Sundays/weekly off are excluded. Delivery charges, service area and start date will be confirmed on WhatsApp before subscription. These are suggested launch prices; check ingredient, packing and delivery costs before accepting bookings.</p>
+</section>
+<section class="wrap" id="order"><div class="eyebrow">Your order</div><h2>Cart & checkout</h2><div class="checkout"><div class="cart"><h3>Your cart</h3><div id="cartItems"><p class="sub">Your cart is empty. Add something tasty from the menu.</p></div><div class="total"><span>Total</span><span id="total">₹0</span></div></div>
+<div class="cart"><h3>Delivery details</h3><label for="customer">Your name</label><input class="field" id="customer" placeholder="Enter your name"><label for="phone">Mobile number</label><input class="field" id="phone" inputmode="tel" placeholder="Enter mobile number"><label for="address">Delivery address</label><textarea class="field" id="address" rows="3" placeholder="House / street / area / city"></textarea><div><b>Payment method</b><div class="pay"><label><input type="radio" name="payment" value="Cash on Delivery" checked> Cash on Delivery</label><label><input type="radio" name="payment" value="Online Payment"> Online Payment (confirm with restaurant)</label></div></div><button class="btn" style="width:100%" onclick="placeOrder()">Place order on WhatsApp</button><p class="notice">Online payment is selected as a preference only. Online payment is not processed on this website yet. The customer can select it as a preference; confirm UPI/payment details directly with the restaurant. Orders are sent to the restaurant WhatsApp number.</p></div></div></section>
+<section class="wrap" id="contact"><div class="eyebrow">Visit / contact</div><h2>We'd love to serve you</h2><div class="info"><div><strong>Restaurant</strong>RADHE SHYAM (ONLY VEG)</div><div><strong>Location</strong>House No. 8209/2, Gali No. 11/2, Gurpal Nagar, Near Daba Road, Ludhiana, Punjab - 141003, India</div><div><strong>Phone / WhatsApp</strong>+91 98786 57346</div></div></section>
+</main><footer>© <span id="year"></span> RADHE SHYAM (ONLY VEG) · Pure Vegetarian Food</footer>
+<script>
+/* OWNER SETTINGS: update these values before publishing */
+const WHATSAPP_NUMBER = "919878657346"; // RADHE SHYAM WhatsApp number
+const UPI_ID = ""; // optional, e.g. yourname@upi (configure and verify before use)
+const menu = [
+ {id:1,name:"Aloo Paratha",category:"Breakfast",price:60,desc:"Punjabi-style potato-stuffed paratha, served hot.",img:"images/aloo-paratha.jpg"},
+ {id:2,name:"Gobi Paratha",category:"Breakfast",price:60,desc:"Fresh cauliflower-stuffed paratha.",img:"images/gobi-paratha.jpg"},
+ {id:3,name:"Plain Paratha",category:"Breakfast",price:35,desc:"Flaky, freshly cooked Punjabi paratha.",img:"images/plain-paratha.jpg"},
+ {id:4,name:"Paneer Paratha",category:"Breakfast",price:80,desc:"Paratha stuffed with seasoned paneer.",img:"images/paratha-meal.jpg"},
+ {id:5,name:"Chole Bhature",category:"Breakfast",price:120,desc:"Classic North Indian breakfast favourite.",img:"images/chole-bhature.jpg"},
+ {id:6,name:"Dal Chawal",category:"Ghar Ka Khana",price:90,desc:"Simple ghar jaisa dal aur steamed rice.",img:"images/dal-chawal.jpg"},
+ {id:7,name:"Roti Sabzi Meal",category:"Ghar Ka Khana",price:100,desc:"Fresh rotis with seasonal vegetarian sabzi.",img:"images/roti-sabzi.jpg"},
+ {id:8,name:"Rajma Chawal",category:"Ghar Ka Khana",price:120,desc:"Homestyle rajma served with rice.",img:"images/rajma-chawal.jpg"},
+ {id:9,name:"Kadhi Chawal",category:"Ghar Ka Khana",price:110,desc:"Punjabi kadhi with rice.",img:"images/dal-chawal.jpg"},
+ {id:10,name:"Simple Veg Thali",category:"Ghar Ka Khana",price:150,desc:"Roti, dal, seasonal sabzi, rice and salad.",img:"images/paratha-meal.jpg"},
+ {id:11,name:"Paneer Butter Masala",category:"Main Course",price:220,desc:"Creamy tomato gravy with soft paneer.",img:"images/paneer-curry.jpg"},
+ {id:12,name:"Masala Dosa",category:"South Indian",price:100,desc:"Crispy dosa with potato masala.",img:"images/plain-paratha.jpg"},
+ {id:13,name:"Veg Fried Rice",category:"Chinese",price:140,desc:"Wok-tossed rice with fresh vegetables.",img:"images/roti-sabzi.jpg"},
+ {id:14,name:"Gulab Jamun",category:"Desserts",price:60,desc:"Two soft, syrup-soaked pieces.",img:"images/paneer-curry.jpg"}
+];
+let cart={}; let active="All";
+const rupees=n=>"₹"+n.toLocaleString("en-IN");
+function renderFilters(){let cats=["All",...new Set(menu.map(x=>x.category))];document.getElementById("filters").innerHTML=cats.map(c=>`<button class="chip ${active===c?'active':''}" onclick="active='${c}';renderFilters();renderMenu()">${c}</button>`).join("")}
+function renderMenu(){let items=menu.filter(x=>active==="All"||x.category===active);document.getElementById("products").innerHTML=items.map(x=>`<article class="food"><img src="${x.img}" alt="${x.name}" loading="lazy"><div class="food-body"><h3>${x.name}</h3><p>${x.desc}</p><div class="food-foot"><span class="price">${rupees(x.price)}</span><button class="add" onclick="add(${x.id})">+ Add</button></div></div></article>`).join("")}
+function add(id){cart[id]=(cart[id]||0)+1;renderCart()}
+function removeItem(id){if(cart[id]>1)cart[id]--;else delete cart[id];renderCart()}
+function renderCart(){let entries=Object.entries(cart);let box=document.getElementById("cartItems");if(!entries.length){box.innerHTML='<p class="sub">Your cart is empty. Add something tasty from the menu.</p>'}else{box.innerHTML=entries.map(([id,q])=>{let p=menu.find(x=>x.id==id);return `<div class="cart-row"><span>${p.name} × ${q}</span><span>${rupees(p.price*q)} <button onclick="removeItem(${id})">−</button></span></div>`}).join("")}document.getElementById("total").textContent=rupees(entries.reduce((s,[id,q])=>s+menu.find(x=>x.id==id).price*q,0))}
+function placeOrder(){let entries=Object.entries(cart);if(!entries.length){alert("Please add items to your cart first.");return}let name=document.getElementById("customer").value.trim(),phone=document.getElementById("phone").value.trim(),address=document.getElementById("address").value.trim();if(!name||!phone||!address){alert("Please enter your name, mobile number and delivery address.");return}if(WHATSAPP_NUMBER.includes("X")){alert("Website owner: Please set WHATSAPP_NUMBER in the code before accepting orders.");return}let payment=document.querySelector('input[name="payment"]:checked').value;let lines=entries.map(([id,q])=>{let p=menu.find(x=>x.id==id);return `${p.name} x ${q} = ${rupees(p.price*q)}`});let total=entries.reduce((s,[id,q])=>s+menu.find(x=>x.id==id).price*q,0);let msg=`New order - RADHE SHYAM (ONLY VEG)%0A%0ACustomer: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(phone)}%0AAddress: ${encodeURIComponent(address)}%0A%0A${encodeURIComponent(lines.join("\n"))}%0A%0ATotal: ${encodeURIComponent(rupees(total))}%0APayment: ${encodeURIComponent(payment)}`;window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`,"_blank")}
+function tiffinEnquiry(plan){if(WHATSAPP_NUMBER.includes("X")){alert("Restaurant WhatsApp number is not configured yet.");return}let msg=`Hello RADHE SHYAM (ONLY VEG), I want to enquire about: ${plan}. Please share monthly price, delivery details and start date.`;window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank")}
+document.getElementById("year").textContent=new Date().getFullYear();renderFilters();renderMenu();renderCart();
+</script>
+</body></html>
